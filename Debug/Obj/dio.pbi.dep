@@ -1,0 +1,6 @@
+dio.pbi: C:\MQ_Summer_Internship_2022\Project\Project-DariusMQ\dio.c \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.4\avr\inc\iom324pb.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.4\avr\inc/iomacro.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.4\avr\inc/bitdefinitions/iom324pb.inc \
+  C:\MQ_Summer_Internship_2022\Project\Project-DariusMQ/dio.h \
+  C:\MQ_Summer_Internship_2022\Project\Project-DariusMQ/dio_cfg.h

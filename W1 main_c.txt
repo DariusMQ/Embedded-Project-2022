@@ -1,0 +1,48 @@
+       
+
+#define MAX(x,y) (x<y)?y:x;
+
+#define average(x,y) (float)x/y;
+
+#define inside(x,y,z) int ok;\
+                      if(z>=x&&z<=y)\
+                         ok=1;\
+                       else\
+                         ok=0;
+                           
+#define outside(x,y,z) if(z<x&&z>y)\
+                         ok=1;\
+                       else\
+                         ok=0;
+                           
+#define ranges(x,y,z,s,t) if((z>=x&&z<=y)&&(z>=s&&z<=t))\
+                         ok=1;\
+                       else\
+                         ok=0;
+ 
+struct student{
+char Name[20];
+unsigned char Age;
+unsigned char Height;
+};
+                     
+struct student Students={"Darius",20,173};
+
+typedef int intar; 
+intar a,b;
+                           
+int c;
+float f;
+
+
+
+void main(void){
+a=3;
+b=1;
+c=MAX(a,b);
+f=average(a,b);
+inside(2,7,a)
+outside(2,7,b)
+ranges(0,10,c,2,7)
+
+}

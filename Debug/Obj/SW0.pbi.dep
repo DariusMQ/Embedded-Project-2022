@@ -1,0 +1,7 @@
+SW0.pbi: C:\Users\maryj\OneDrive\Desktop\dariusel\Project-DariusMQ\SW0.c \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.4\avr\inc\iom324pb.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.4\avr\inc/iomacro.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.4\avr\inc/bitdefinitions/iom324pb.inc \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.4\avr\inc\intrinsics.h \
+  C:\Users\maryj\OneDrive\Desktop\dariusel\Project-DariusMQ/SW0.h \
+  C:\Users\maryj\OneDrive\Desktop\dariusel\Project-DariusMQ/gpio.h

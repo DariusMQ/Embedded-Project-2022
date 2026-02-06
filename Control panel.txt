@@ -1,0 +1,37 @@
+Led_setup(LED0);    Led_setup(LED1);       Led_setup(LED2);       Led_setup(LED3);       Led_setup(LED);
+SW0_setup(SW0);    SW0_setup(BUTTON1);    SW0_setup(BUTTON2);    SW0_setup(BUTTON3);
+DDRD_Bit6=0; PORTD_Bit6=1;
+
+
+                                    Global_Interrupts=ENABLED;    
+                                  TIMER_Prescaler_Reset=DISABLED;    
+                                  TIMER2_Prescaler_Reset=DISABLED;
+                                TIMER_Synchronization_Mode=DISABLED;    
+
+
+TIMER0_Overflow_Interrupt=DISABLED;                    TIMER1_Overflow_Interrupt=DISABLED;
+TIMER0_Compare_MatchA_Interrupt=DISABLED;              TIMER1_Compare_MatchA_Interrupt=DISABLED;
+TIMER0_Compare_MatchB_Interrupt=DISABLED;             TIMER1_Compare_MatchB_Interrupt=DISABLED;
+TIMER0_Force_Output_Compare_A=DISABLED;               TIMER1_Force_Output_Compare_A=DISABLED;
+TIMER0_Force_Output_Compare_B=DISABLED;               TIMER1_Force_Output_Compare_B=DISABLED;
+                                                      TIMER1_Input_Capture_Interrupt=DISABLED;
+                                                      TIMER1_Input_Capture_Edge_Select=FALLING_EDGE;
+                                                      TIMER1_Input_Capture_Noise_Canceler=DISABLED;
+
+
+TIMER0_Operation_Mode(CTC_Mode);                      TIMER1_Operation_Mode(Normal_Mode);           
+TIMER0_COM_mode_OC0A(Toggle_Mode);                    TIMER1_COM_mode_OC1A(Normal_Mode);
+TIMER0_COM_mode_OC0B(Normal_Mode);                    TIMER1_COM_mode_OC1B(Normal_Mode);
+          
+
+
+
+OCR0A=174;                                            //OCR1AH=249; OCR1AH=249;
+//OCR0B=249;                                          //OCR1BH=249; OCR1BL=249;
+                                                      //ICR1H=249; ICR1L=249;
+
+TIMER0_set_window(10 seconds);                            //in terms of TIMER1_set_window() we have no TIMER1_set_window()
+TIMER0_set_prescaler(8);                              TIMER1_set_prescaler(0);
+
+
+
